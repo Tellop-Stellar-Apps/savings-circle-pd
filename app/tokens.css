@@ -1,0 +1,93 @@
+/*
+ * The chosen look, written by Tellop when the look-and-feel step was approved.
+ *
+ * This store app ships its own: the gold day table. A cream page with ivory
+ * cards, very deep burgundy ink, one burgundy for the button, and gold as a
+ * mark and a thin edge. The `sidebar` names carry the cloth: the burgundy
+ * panel the ring of seats sits on, its cream words, the gold of a seat that
+ * paid and the ivory of the seat that is lit. 18px corners, round forms, and
+ * one soft shadow tinted with the ink.
+ *
+ * Whole-file: Tellop rewrites this file rather than editing parts of it, so
+ * anything added here is replaced the next time the look changes. Everything
+ * else reads these names - see app/globals.css.
+ *
+ * The app is light. The .dark set below is the same theme's dark half, kept
+ * for later: nothing here or in the app turns it on, and nothing should be
+ * added that does.
+ */
+
+:root {
+  color-scheme: light;
+  --background: #f8f0de;
+  --foreground: #3b0d1a;
+  --card: #fffaf0;
+  --card-foreground: #3b0d1a;
+  --popover: #fffaf0;
+  --popover-foreground: #3b0d1a;
+  --primary: #7b1730;
+  --primary-foreground: #fff5df;
+  --secondary: #f2e3c2;
+  --secondary-foreground: #3b0d1a;
+  --muted: #f3e9d3;
+  --muted-foreground: #6e4944;
+  --accent: #efca6e;
+  --accent-foreground: #3b0d1a;
+  --destructive: #b3261e;
+  --destructive-foreground: #ffffff;
+  --border: #e4d2ab;
+  --input: #9a7b45;
+  --ring: #7b1730;
+  --chart-1: #b08010;
+  --chart-2: #8f1d38;
+  --chart-3: #a4552b;
+  --chart-4: #8a6f3e;
+  --chart-5: #5c3a34;
+  --sidebar: #6d1329;
+  --sidebar-foreground: #fff5df;
+  --sidebar-primary: #efc862;
+  --sidebar-primary-foreground: #3b0d1a;
+  --sidebar-accent: #fffaf0;
+  --sidebar-accent-foreground: #3b0d1a;
+  --sidebar-border: #c99b3c;
+  --sidebar-ring: #efc862;
+  --radius: 18px;
+  --shadow: 0 1px 2px rgba(59, 13, 26, 0.06), 0 18px 40px -18px rgba(59, 13, 26, 0.28);
+}
+
+.dark {
+  --background: #1b0a10;
+  --foreground: #f7ead0;
+  --card: #28111a;
+  --card-foreground: #f7ead0;
+  --popover: #2f1520;
+  --popover-foreground: #f7ead0;
+  --primary: #f4dcc0;
+  --primary-foreground: #3b0d1a;
+  --secondary: #3a1a24;
+  --secondary-foreground: #f7ead0;
+  --muted: #32171f;
+  --muted-foreground: #d4b9a2;
+  --accent: #5a2433;
+  --accent-foreground: #f7ead0;
+  --destructive: #ff7a6b;
+  --destructive-foreground: #1b0a10;
+  --border: #4a2530;
+  --input: #8f6672;
+  --ring: #e0b64c;
+  --chart-1: #e0b64c;
+  --chart-2: #de6f86;
+  --chart-3: #d08a55;
+  --chart-4: #b59a6a;
+  --chart-5: #d4b9a2;
+  --sidebar: #4d1126;
+  --sidebar-foreground: #f7ead0;
+  --sidebar-primary: #e0b64c;
+  --sidebar-primary-foreground: #2b0f17;
+  --sidebar-accent: #f7ead0;
+  --sidebar-accent-foreground: #3b0d1a;
+  --sidebar-border: #b98f3a;
+  --sidebar-ring: #e0b64c;
+  --radius: 18px;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 18px 40px -18px rgba(0, 0, 0, 0.65);
+}
