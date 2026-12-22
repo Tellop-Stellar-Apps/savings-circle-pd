@@ -81,6 +81,22 @@ pnpm test
 pnpm typecheck
 ```
 
+The four savings circle test files live in `tests/` (the other files there belong to the starter kit):
+
+- `tests/circle.test.mjs`: the app's calls to its savings circle contract (`lib/stellar/circle.ts`), each of the six changes, and refusal codes 903–915, against the stand-in RPC service.
+- `tests/circle-live.test.mjs`: what the savings circle's page asks of the network and the wallet, and when (`app/circle-live.ts` and `app/wallet-live.ts`), including when a step runs and when the circle is read again.
+- `tests/circle-view.test.mjs`: what the page decides to show (`app/circle-view.ts`) — including which buttons and steps are offered in each stage — and the English and Turkish sentences it uses (`app/circle-words.ts`).
+- `tests/circle-screens.test.mjs`: the savings circle's screens drawn by React on the server from the real components and locale files, in English and in Turkish.
+
+To run one file or one test by its name:
+
+```sh
+node --test tests/circle-view.test.mjs
+node --test --test-name-pattern="the round’s time is up" tests/circle-view.test.mjs
+```
+
+These tests never reach the network. The contract's own tests live in `contracts/circle/src/test.rs`; run them with `cargo test` inside `contracts/circle/`.
+
 ## Türkçe
 
 Bu uygulama, Pathnomic Labs’in uygulama yapıcısı Tellop ile, Tellop’un Stellar
@@ -127,6 +143,22 @@ Sonra <http://localhost:3000> adresini açın. Bitmiş uygulama için önce
 bölümlerini denemek için onu, Varial’ı Stellar’ın test ağına ayarladığınız bir
 tarayıcıda açın. Testler için `pnpm test` ve `pnpm typecheck` komutlarını
 çalıştırın.
+
+`tests/` içindeki dört altın günü (tasarruf çemberi) test dosyası şunlardır (diğer dosyalar başlangıç kitine aittir):
+
+- `tests/circle.test.mjs`: uygulamanın sözleşme çağrıları (`lib/stellar/circle.ts`), altı değişiklik adımı ve 903–915 ret kodları (sahte RPC servisine karşı).
+- `tests/circle-live.test.mjs`: sayfanın ağdan ve cüzdandan neyi ne zaman istediği (`app/circle-live.ts` ve `app/wallet-live.ts`), bir adımın ne zaman çalıştığı ve çemberin ne zaman yeniden okunduğu.
+- `tests/circle-view.test.mjs`: sayfanın ne göstereceğine karar verdiği kurallar (`app/circle-view.ts`) — her aşamada sunulan düğmeler ve adımlar dahil — ve kullandığı İngilizce ile Türkçe cümleler (`app/circle-words.ts`).
+- `tests/circle-screens.test.mjs`: gerçek bileşenler ve dil dosyalarıyla sunucuda React tarafından çizilen İngilizce ve Türkçe ekranlar.
+
+Tek bir dosyayı veya ada göre tek bir testi çalıştırmak için:
+
+```sh
+node --test tests/circle-view.test.mjs
+node --test --test-name-pattern="the round’s time is up" tests/circle-view.test.mjs
+```
+
+Bu testler ağa hiç bağlanmaz. Sözleşmenin kendi testleri `contracts/circle/src/test.rs` dosyasındadır; `contracts/circle/` klasöründe `cargo test` komutuyla çalıştırılır.
 
 - İnsanların uygulamaya kaydettikleri `.data/app.db` dosyasında durur.
 - Eklenen fotoğraflar ve dosyalar `.data/files/` klasöründe durur. Tellop
